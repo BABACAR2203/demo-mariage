@@ -1,0 +1,6 @@
+Photos provisoires Unsplash (licence Unsplash), à remplacer avant la version finale.
+porte.jpg   https://unsplash.com/photos/OtJwWEnSMtY
+couple.jpg  https://unsplash.com/photos/7K67WDBrcIs
+maries.jpg  https://unsplash.com/photos/nRrFmCS6vTE
+table.jpg   https://unsplash.com/photos/IjuDLfb2vYo
+tenues.jpg  https://unsplash.com/photos/ssj4bLDQ_m0 et https://unsplash.com/photos/JYI4s0oqQQM

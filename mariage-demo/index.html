@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mariage Awa et Ousmane</title>
+<meta name="claude:search" content="Démo d'invitation de mariage digitale ivoire et doré, avec des noms et photos d'exemple. L'invité ouvre de grandes portes sur une salle de réception, découvre les prénoms, la date, le programme, les tenues et le lieu, puis confirme sa présence et reçoit une carte d'accès avec QR code. Aussi appelée faire-part digital, RSVP, e-invitation.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mariage d’Awa et Ousmane">
+<meta property="og:description" content="Une invitation vous attend. Démonstration, noms fictifs.">
+<meta property="og:url" content="https://babacar2203.github.io/demo-mariage/">
+<meta property="og:image" content="https://babacar2203.github.io/demo-mariage/images/apercu.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..600&family=Jost:wght@300..600&family=Pinyon+Script&display=swap">
+<style>
+:root{--accent:#46543f;--ivory:#f8f5ee;--paper:#fffdf8;--ink:#2f2920;--soft:#6a6051;--gold:#b8954f;--goldink:#806024;--dark:#251f18;--ok:#17693f;--no:#a3202c;--warn:#f0cf86;
+ --title:"Bodoni Moda",Didot,Georgia,serif;--script:"Pinyon Script","Snell Roundhand",cursive}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;color-scheme:light;background:var(--ivory);color:var(--ink);font:400 18px/1.6 Jost,"Century Gothic",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:var(--title);font-weight:400;line-height:1.12;margin:0;text-wrap:balance}
+h2{font-size:34px}p{margin:0;text-wrap:pretty}
+button,select,input,.btn{font:inherit;min-height:50px;border-radius:2px;border:1px solid transparent}
+button,.btn{cursor:pointer;font-weight:500;padding:10px 26px;display:inline-flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;transition:background .3s,color .3s}
+:focus-visible,.btn:focus-within{outline:2px solid var(--gold);outline-offset:3px}
+.main{background:var(--accent);color:var(--paper)}.main:hover{background:var(--ink)}
+.line{background:none;border-color:var(--gold);color:inherit}.line:hover{background:#b8954f22}
+.link{background:none;color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px;padding-inline:10px;font-weight:400}
+
+/* Ouverture */
+.scene{position:relative;height:clamp(500px,100svh,920px);container-type:size;overflow:clip;isolation:isolate;background:var(--dark);color:var(--ivory)}
+.scene>*{position:absolute;inset:0}
+.scene canvas,.scene img,.scene video{width:100%;height:100%;object-fit:cover;display:block}
+.back{transform:scale(1.14);transition:transform 9s cubic-bezier(.2,.5,.2,1)}[data-s=go] .back,[data-s=open] .back{transform:none}
+.back img{position:absolute;inset:0}
+.film{opacity:0;transition:opacity .4s}.playing .film{opacity:1}
+.front{perspective:1500px}
+.front>img{position:absolute;inset:0}
+.photo .leaf,.hinge .leaf{display:none}
+/* Porte provisoire : le cadre reste, les deux battants de la photo pivotent */
+.pic{display:none;position:absolute;left:50%;top:50%;width:max(100cqw,75cqh);aspect-ratio:3/4;transform:translate(-50%,-50%);perspective:1400px;perspective-origin:49% 56%}.hinge .pic{display:block}
+.pic div{position:absolute;inset:0;background:url(images/provisoire/porte.jpg) 0 0/100% 100%}
+.pic .fr{clip-path:polygon(evenodd,0 0,100% 0,100% 100%,0 100%,0 0,25.67% 22.7%,48.92% 22.44%,72.5% 22.1%,76.83% 91.7%,49.58% 91.45%,22.67% 91.25%,25.67% 22.7%,0 0)}
+.pic .pl{clip-path:polygon(25.6% 22.65%,48.95% 22.4%,49.62% 91.5%,22.6% 91.3%);transform-origin:24.2% 50%}
+.pic .pr{clip-path:polygon(48.9% 22.4%,72.6% 22.05%,76.9% 91.75%,49.55% 91.5%);transform-origin:74.7% 50%}
+[data-s=go] .hinge .pl{animation:pl 3.4s both cubic-bezier(.62,0,.24,1)}[data-s=go] .hinge .pr{animation:pr 3.4s both cubic-bezier(.62,0,.24,1)}
+[data-s=go] .hinge{animation:walk 3.6s 1.5s both cubic-bezier(.55,0,.35,1);transform-origin:49% 56%}
+@keyframes pl{to{transform:rotateY(86deg);filter:brightness(.45)}}@keyframes pr{to{transform:rotateY(-86deg);filter:brightness(.45)}}
+@keyframes walk{70%{opacity:1}to{transform:scale(3);opacity:0}}
+.leaf{position:absolute;top:0;bottom:0;width:50.1%;padding:4cqh 5cqw 5cqh;display:grid;grid-template-rows:5fr 1.15fr 4fr;gap:3cqh;background:linear-gradient(90deg,#d9cdb5,#f3ecdd 12%,#f8f2e6 55%,#eee5d3 94%,#cbbd9f);box-shadow:inset 0 0 90px #a88f5e33}
+.leaf.l{left:0;transform-origin:left;border-right:1px solid #9c8455}.leaf.r{right:0;transform-origin:right;background:linear-gradient(270deg,#cfc2a8,#efe7d7 12%,#f5eee1 55%,#ebe1ce 94%,#c2b393);border-left:1px solid #fff8}
+.leaf>i{display:grid;place-items:center;position:relative;background:linear-gradient(160deg,#fbf7ee,#ebe1ce);box-shadow:0 0 0 1px #c9b78f,0 0 0 7px #f3ebdb,0 0 0 8px #b9a57a88,-3px -3px 10px 6px #fff9,5px 7px 14px 7px #8a734333,inset 4px 5px 12px #8a73433d,inset -3px -3px 8px #fff}
+.leaf>i::before{content:"";position:absolute;inset:clamp(8px,2.6cqw,16px);border:1px solid #c2a25c;box-shadow:0 1px 0 #fff,inset 0 1px 0 #fff}
+.leaf>i:nth-child(2)::before{display:none}
+.leaf b{font:400 clamp(46px,8.5cqh,72px)/1 var(--script);color:#a98440;text-shadow:0 1px 0 #fff}
+.leaf::after{content:"";position:absolute;top:44%;height:16%;width:9px;border-radius:5px;background:linear-gradient(90deg,#8a6a2c,#f6e3ae 38%,#c9a352 62%,#7a5b22);box-shadow:4px 6px 10px #5a43194d}
+.leaf.l::after{right:10px}.leaf.r::after{left:10px}
+.leaf::before{content:"";position:absolute;inset:0;z-index:1;background:#1c140a;opacity:0}
+.glow{pointer-events:none;opacity:0;background:radial-gradient(ellipse 60% 75% at 50% 52%,#fff3d3,#ffd98c99 38%,#ffd98c00 75%)}
+.shade{pointer-events:none;opacity:0;transition:opacity 1.8s;background:linear-gradient(#1c140acc,#1c140a8c 40%,#1c140a99 60%,#1c140a26 78%,#1c140a99)}.named .shade{opacity:1}
+[data-s=open] .front{visibility:hidden}
+[data-s=go] .leaf.l{animation:l 3.8s both cubic-bezier(.62,0,.24,1)}[data-s=go] .leaf.r{animation:r 3.8s both cubic-bezier(.62,0,.24,1)}
+[data-s=go] .leaf::before{animation:dim 3.8s both}
+[data-s=go] .photo{animation:near 4.4s both cubic-bezier(.5,0,.3,1)}
+[data-s=go]:not(.playing) .glow{animation:glow 4.2s both}
+.playing .front{opacity:0;transition:opacity .3s}
+@keyframes l{to{transform:rotateY(98deg)}}@keyframes r{to{transform:rotateY(-98deg)}}
+@keyframes dim{60%,to{opacity:.55}}
+@keyframes near{55%{opacity:1}to{transform:scale(1.7);opacity:0}}
+@keyframes glow{45%{opacity:.75}to{opacity:0}}
+.before{inset:auto 0 4cqh!important;margin:auto;width:min(300px,80%);padding:16px 18px;display:grid;gap:4px;justify-items:center;text-align:center;color:var(--ink);background:var(--paper);box-shadow:0 0 0 5px var(--paper),0 0 0 6px var(--gold),0 0 0 12px var(--paper),0 18px 44px 8px #3a2c1255;transition:opacity .6s,transform .8s}
+.before h1{font-size:27px}.before button{margin-top:12px}
+[data-s=go] .before,[data-s=open] .before{opacity:0;transform:translateY(16px);visibility:hidden;transition:opacity .6s,transform .8s,visibility 0s .8s}
+.after{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:7cqh 20px 18px;visibility:hidden}
+.after.top{justify-content:flex-start}
+.named .after{visibility:visible}
+.after p{font-size:19px;max-width:19em;text-wrap:balance}
+.after .big{font:400 clamp(66px,min(23cqw,13cqh),124px)/.95 var(--script);margin:3.5cqh 0 4cqh}.after .big span{display:block;padding:.06em .3em}
+.after .big .et{font-size:.5em;line-height:1}
+.after .date{font:400 23px/1.3 var(--title)}
+.after div{position:absolute;inset:auto 0 22px;display:flex;justify-content:center;gap:6px}
+.after .line{background:#251f1899;border-color:#d9be85}
+.named .after>*{animation:show 1.8s both var(--t,0s)}
+.named .after .big span{-webkit-mask:linear-gradient(100deg,#000 45%,#0000 60%) 0 0/260% 100% no-repeat;mask:linear-gradient(100deg,#000 45%,#0000 60%) 0 0/260% 100% no-repeat;animation:write 2.2s both var(--t) ease-in-out}
+@keyframes show{from{opacity:0}}
+@keyframes write{from{-webkit-mask-position:100% 0;mask-position:100% 0}}
+
+/* Page */
+.wrap{max-width:600px;margin:auto;padding:0 24px}
+.sec{padding-block:72px;text-align:center}.sec .wrap{display:grid;gap:18px;justify-items:center}
+.sec p{color:var(--soft);max-width:30em}
+.words{padding-bottom:20px}.words .wrap{gap:22px}.words p{font:400 23px/1.5 var(--title);color:var(--ink);max-width:21em;text-wrap:balance}
+.words .sign{font:400 46px/1.1 var(--script);color:var(--goldink)}
+.day{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px;width:100%;max-width:440px;font:400 20px/1.3 var(--title)}
+.day span{border-block:1px solid var(--gold);padding-block:10px}.day b{font-size:104px;font-weight:400;line-height:.95}
+.month{font:400 24px/1 var(--title);margin-block:-6px 4px}
+.sec .left{color:var(--ink);font-variant-numeric:tabular-nums}.acts{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.slot{position:relative;margin:0;overflow:clip;background:var(--dark)}.slot canvas,.slot img{display:block;width:100%;height:100%;object-fit:cover}.slot img{position:absolute;inset:0}
+#s-maries{height:clamp(380px,100vw,600px)}#s-maries img{object-position:50% 20%}#s-table{height:clamp(300px,62vw,460px)}#s-tenues{width:100%;aspect-ratio:3/2}
+.prog ol{list-style:none;margin:10px 0 0;padding:0;width:100%;max-width:440px}
+.prog li{display:grid;grid-template-columns:1fr 1.5fr;gap:24px;align-items:baseline;padding-block:16px;border-top:1px solid #dccca8;text-align:start;font-size:19px}.prog li:last-child{border-bottom:1px solid #dccca8}
+.prog time{text-align:end;font:400 23px/1.2 var(--title);color:var(--goldink)}
+.tones{display:flex;gap:26px;justify-content:center;font-size:16px}.tones span{display:grid;gap:8px;justify-items:center}.tones i{width:44px;height:44px;border-radius:50%;box-shadow:inset 0 0 0 1px #0002}
+.white{background:var(--paper);border-block:1px solid #e6dcc6}
+.place{font:400 24px/1.3 var(--title);color:var(--ink)!important}
+.duo{display:grid;gap:56px}.duo>div{display:grid;gap:14px;justify-items:center}
+.note{font-size:16px}
+.two{display:grid;gap:12px;width:100%;max-width:340px}
+.step{display:flex;align-items:center;justify-content:center;gap:22px}.step button{width:52px;height:52px;padding:0;font-size:24px;border-radius:50%}
+.step button:disabled{opacity:.35;cursor:default}.step output{font:400 52px/1 var(--title);min-width:1.2em;text-align:center}
+.pass{width:min(100%,330px);margin:12px;padding:34px 22px 28px;background:var(--paper);display:grid;gap:4px;justify-items:center;box-shadow:0 0 0 1px var(--gold),0 0 0 7px var(--paper),0 0 0 8px #d9c594,0 24px 50px 4px #6b542a33;animation:show 1.2s both}
+.pass .mono{font:400 42px/1 var(--script);color:var(--goldink)}.pass svg{width:196px;height:196px;margin-block:10px}
+.pass .big{font-size:27px}.pass b{font-weight:500}.pass span:last-child{color:var(--soft);font-size:16px}
+
+.end{padding:26px 24px 34px;text-align:center;color:var(--soft);font-size:16px}
+@media(min-width:900px){body{background:var(--dark)}main{max-width:620px;margin:auto;background:var(--ivory)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<main id="invitation">
+  <div class="scene" id="scene" data-s="closed">
+    <div class="back" id="s-couple"><canvas data-seed="11"></canvas></div>
+    <video class="film" id="film" muted playsinline preload="auto"></video>
+    <div class="front" id="front" aria-hidden="true">
+      <div class="pic"><div class="pl"></div><div class="pr"></div><div class="fr"></div></div>
+      <div class="leaf l"><i></i><i><b>A</b></i><i></i></div><div class="leaf r"><i></i><i><b>O</b></i><i></i></div>
+    </div>
+    <div class="glow"></div><div class="shade"></div>
+    <div class="before"><h1 id="who"></h1><p>Une invitation vous attend.</p><button class="main" id="open">Ouvrir les portes</button></div>
+    <div class="after" id="after">
+      <p id="lead"></p>
+      <h2 class="big"><span style="--t:.4s">Awa</span><span class="et" style="--t:1.2s">&amp;</span><span style="--t:1.5s">Ousmane</span></h2>
+      <p class="date" style="--t:2.6s">17 avril 2027</p>
+      <div style="--t:3.2s"><button class="line" id="more">Découvrir</button><button class="link" id="again">Revoir</button></div>
+    </div>
+  </div>
+
+  <div id="inside" hidden>
+    <div class="sec words" id="when"><div class="wrap">
+      <p>Entourés de nos deux familles, nous serions heureux de vous compter parmi nous le jour où nous nous dirons oui.</p>
+      <span class="sign">Awa &amp; Ousmane</span>
+    </div></div>
+    <figure class="slot" id="s-maries"><canvas data-seed="51"></canvas></figure>
+    <div class="sec"><div class="wrap">
+      <div class="day"><span>Samedi</span><b>17</b><span>16 heures</span></div>
+      <div class="month">avril 2027</div>
+      <p class="left" id="left"></p>
+      <div class="acts"><a class="btn main" id="gcal" target="_blank" rel="noopener">Ajouter à Google Agenda</a><a class="btn line" id="ics" download="mariage-awa-ousmane.ics" hidden>iPhone et autres agendas</a></div>
+    </div></div>
+    <figure class="slot" id="s-table"><canvas data-seed="23"></canvas></figure>
+    <div class="sec prog"><div class="wrap"><h2>La journée</h2>
+      <ol><li><time>16 h</time>Cérémonie</li><li><time>17 h 30</time>Photos et rafraîchissements</li><li><time>19 h 30</time>Dîner</li><li><time>22 h</time>Soirée dansante</li></ol>
+    </div></div>
+    <div class="sec white"><div class="wrap"><h2>Votre tenue</h2>
+      <p>Traditionnelle ou de soirée, dans des tons doux. Le blanc est réservé aux mariés.</p>
+      <div class="tones"><span><i style="background:#dcc79c"></i>Champagne</span><span><i style="background:#9aa78d"></i>Sauge</span><span><i style="background:#c99a83"></i>Rose thé</span></div>
+      <figure class="slot" id="s-tenues"><canvas data-seed="37"></canvas></figure>
+    </div></div>
+    <div class="sec"><div class="wrap duo">
+      <div><h2>Le lieu</h2><p class="place">Salon des Lilas, Dakar</p><p class="note">Lieu fictif : la carte s'ouvre sur Dakar.</p><a class="btn line" href="https://www.google.com/maps/search/?api=1&query=Dakar" target="_blank" rel="noopener">Voir sur la carte</a></div>
+      <div><h2>Une question ?</h2><p>Khadija, qui organise la journée, vous répond sur WhatsApp.</p><a class="btn line" id="wa" target="_blank" rel="noopener">Écrire sur WhatsApp</a><p class="note">Démo : aucun numéro n'est relié, WhatsApp vous laisse choisir le contact.</p></div>
+    </div></div>
+    <div class="sec white rsvp" id="rsvp"><div class="wrap" id="answer" aria-live="polite"></div></div>
+    <div class="end"><p>Démonstration : noms, lieu et photos d'exemple.</p><button class="link" id="reset">Recommencer</button></div>
+  </div>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
+const pers=n=>n+(n>1?' personnes':' personne');
+const KEY='mariage-invitation-1';
+
+// Une seule personne par lien : l'invitation ne contient jamais la liste des autres invités.
+// max = places offertes, n = places confirmées, rep = 'oui', 'non' ou null
+const fresh=()=>({guest:{name:'Fatou Ndiaye',code:'K7P2',max:3,table:5,rep:null,n:0},opened:false});
+let S=fresh(),want=null;
+try{const v=JSON.parse(localStorage.getItem(KEY));if(v?.guest?.code)S=v}catch{}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+const me=()=>S.guest,card=g=>`AO27-${g.code}-${g.n}`;
+
+/* Images et film : un fichier déposé dans images/ remplace la photo provisoire du même nom (images/provisoire/). */
+const FILM='images/ouverture.mp4';
+const ALT={porte:'',couple:'La salle de réception, ses lustres et ses tables dressées',maries:'Les mariés en tenue traditionnelle, souriants',table:'Bouquet de roses blanches et bougies',tenues:'Un invité en grand boubou et une invitée en tenue brodée avec foulard'};
+const scene=$('scene'),film=$('film'),calm=matchMedia('(prefers-reduced-motion:reduce)'),got={};
+let timers=[];
+function place(k,i,own){got[k]=own;
+ if(k==='porte'){$('front').classList.add(own?'photo':'hinge');if(own)$('front').append(i);return}
+ i.alt=ALT[k];$('s-'+k).append(i);if(k==='couple')$('after').classList.add('top')}
+for(const k in ALT){const i=new Image();i.onload=()=>place(k,i,true);i.onerror=()=>{const p=new Image();p.onload=()=>place(k,p,false);p.src='images/provisoire/'+k+'.jpg'};i.src='images/'+k+'.jpg'}
+film.onloadeddata=()=>{got.film=true;if(!got.couple&&scene.dataset.s==='open')lastFrame()};film.src=FILM;
+const lastFrame=()=>{film.currentTime=Math.max(0,film.duration-.05);scene.classList.add('playing')};
+
+/* Sans photo : lumières de bougies floues, comme un arrière-plan d'appareil photo */
+for(const c of document.querySelectorAll('canvas[data-seed]')){let r=+c.dataset.seed*7919;const R=()=>(r=r*16807%2147483647)/2147483647,W=c.width=900,H=c.height=c.closest('#s-couple')?1400:600,x=c.getContext('2d');
+ const g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'#1d150c');g.addColorStop(.5,'#6b4a22');g.addColorStop(.72,'#4a3218');g.addColorStop(1,'#1a120a');x.fillStyle=g;x.fillRect(0,0,W,H);x.globalCompositeOperation='screen';
+ const disc=(X,Y,s,a,h)=>{const q=x.createRadialGradient(X,Y,0,X,Y,s);q.addColorStop(0,`hsla(${h},72%,66%,${a*.75})`);q.addColorStop(.8,`hsla(${h},76%,69%,${a})`);q.addColorStop(.93,`hsla(${h},84%,78%,${a*1.15})`);q.addColorStop(1,`hsla(${h},90%,70%,0)`);x.fillStyle=q;x.beginPath();x.arc(X,Y,s,0,7);x.fill()};
+ for(let i=0;i<7;i++){const X=R()*W,Y=H*(.3+R()*.5),s=W*(.25+R()*.3),q=x.createRadialGradient(X,Y,0,X,Y,s);q.addColorStop(0,'#c98a3a3d');q.addColorStop(1,'#c98a3a00');x.fillStyle=q;x.fillRect(0,0,W,H)}
+ for(let i=0;i<95;i++){const u=R(),d=(R()+R()+R())/3-.5;disc(R()*W,H*(.56+d*1.05),W*(.012+u*u*.062),.07+R()*.24,29+R()*9)}}
+
+function halt(){timers.forEach(clearTimeout);timers=[];film.pause();film.ontimeupdate=film.onended=null;scene.classList.remove('named','playing')}
+const name=()=>scene.classList.add('named'),rest=()=>{scene.dataset.s='open';name()};
+function doors(){const h=$('front').classList.contains('hinge');scene.classList.remove('playing');scene.dataset.s='closed';void scene.offsetWidth;scene.dataset.s='go';timers=[setTimeout(name,h?3800:2700),setTimeout(rest,h?5200:4600)]}
+function play(){halt();S.opened=true;save();scene.dataset.s='closed';void scene.offsetWidth;
+ if(calm.matches)rest();
+ else if(got.film){film.currentTime=0;film.ontimeupdate=()=>{if(film.currentTime>film.duration-1.4)name()};film.onended=rest;
+  film.play().then(()=>{scene.dataset.s='go';scene.classList.add('playing')}).catch(()=>{film.ontimeupdate=film.onended=null;doors()})}
+ else doors();
+ drawInvite()}
+
+/* Compte à rebours et agenda. Dakar est à l'heure UTC. */
+const DAY=Date.UTC(2027,3,17,16),EV={t:'Mariage d’Awa et Ousmane',d:'Pensez à votre carte d’accès avec QR code.',l:'Salon des Lilas, Dakar',a:'20270417T160000Z',b:'20270418T020000Z'};
+function count(){const n=Math.floor((DAY-Date.now())/1000),z=v=>String(v).padStart(2,'0'),d=n/86400|0;
+ $('left').textContent=n<=-86400?'Merci d’avoir fêté ce jour avec nous.':n<=0?'C’est aujourd’hui.':`Dans ${d?d+(d>1?' jours, ':' jour, '):''}${n%86400/3600|0} h ${z(n%3600/60|0)} min ${z(n%60)} s`}
+count();setInterval(count,1000);
+$('gcal').href='https://calendar.google.com/calendar/render?action=TEMPLATE&'+new URLSearchParams({text:EV.t,dates:EV.a+'/'+EV.b,details:EV.d,location:EV.l});
+if(self===top){$('ics').hidden=false;$('ics').href='data:text/calendar;charset=utf-8,'+encodeURIComponent(['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Demo//Mariage//FR','BEGIN:VEVENT','UID:awa-ousmane-demo','DTSTAMP:20261229T000000Z','DTSTART:'+EV.a,'DTEND:'+EV.b,'SUMMARY:'+EV.t,'LOCATION:'+EV.l.replace(',','\\,'),'DESCRIPTION:'+EV.d,'END:VEVENT','END:VCALENDAR'].join('\r\n'))}
+const wa=t=>'https://wa.me/?text='+encodeURIComponent(t);
+
+function qr(text){
+ if(!self.qrcode)return `<p>QR code indisponible sans connexion. Code : ${esc(text)}</p>`;
+ const q=qrcode(0,'M');q.addData(text);q.make();const c=q.getModuleCount();let d='';
+ for(let y=0;y<c;y++)for(let x=0;x<c;x++)if(q.isDark(y,x))d+=`M${x} ${y}h1v1h-1z`;
+ return `<svg viewBox="-2 -2 ${c+4} ${c+4}" role="img" aria-label="QR code de la carte d'accès" shape-rendering="crispEdges"><path fill="#fffdf8" d="M-2-2h${c+4}v${c+4}h-${c+4}z"/><path fill="#251f18" d="${d}"/></svg>`}
+
+const stepper=(v,max,what)=>`<div class="step"><button class="line" data-do="${what}-" aria-label="Une personne de moins" ${v<=1?'disabled':''}>−</button><output>${v}</output><button class="line" data-do="${what}+" aria-label="Une personne de plus" ${v>=max?'disabled':''}>+</button></div>`;
+
+function drawInvite(){
+ const g=me();$('who').textContent=g.name;
+ if(!S.opened)scene.dataset.s='closed';else if(scene.dataset.s==='closed'&&!timers.length&&film.paused)rest();
+ $('inside').hidden=!S.opened;$('after').inert=!S.opened;$('open').closest('.before').inert=S.opened;
+ $('lead').textContent=g.name+', nous vous invitons à notre mariage';
+ $('wa').href=wa(`Bonjour, c'est ${g.name}. J'ai une question sur le mariage d’Awa et Ousmane.`);
+ want??=g.n||g.max;
+ $('answer').innerHTML=g.rep==='oui'?`<h2>Votre carte d’accès</h2>
+  <div class="pass"><span class="mono">A &amp; O</span>${qr(card(g))}<span class="big">${esc(g.name)}</span><b>Table ${g.table}, ${pers(g.n)}</b><span>Code ${g.code}</span></div>
+  <p>Montrez cette carte à l'entrée. Faites une capture d'écran pour l'avoir même sans réseau.</p>
+  <a class="btn main" target="_blank" rel="noopener" href="${esc(wa(`Bonjour, c'est ${g.name}. Je confirme : ${pers(g.n)} au mariage d’Awa et Ousmane.`))}">Prévenir les mariés sur WhatsApp</a>
+  <button class="link" data-do="edit">Modifier ma réponse</button>`
+ :g.rep==='non'?`<h2>Merci d’avoir répondu</h2><p>Votre absence est notée pour Awa et Ousmane.</p><button class="line" data-do="edit">Modifier ma réponse</button>`
+ :`<h2>Serez-vous des nôtres ?</h2>${g.max>1?`<p>Combien serez-vous, vous compris ? ${g.max} places vous sont réservées.</p>${stepper(want,g.max,'w')}`:'<p>Une place vous est réservée.</p>'}
+  <div class="two"><button class="main" data-do="yes">Je viens</button><button class="line" data-do="no">Je ne viens pas</button></div>`}
+
+const draw=()=>{save();drawInvite()};
+const acts={
+ 'w-'(){want--;drawInvite()},'w+'(){want++;drawInvite()},
+ yes(){const g=me();g.rep='oui';g.n=want;draw();$('rsvp').scrollIntoView({block:'start'})},
+ no(){const g=me();g.rep='non';g.n=0;draw()},
+ edit(){const g=me();want=g.n||g.max;g.rep=null;g.n=0;draw()}
+};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-do]');if(b)acts[b.dataset.do]()});
+$('open').onclick=$('again').onclick=play;$('front').onclick=()=>S.opened||play();
+$('more').onclick=()=>$('when').scrollIntoView({behavior:calm.matches?'auto':'smooth'});
+$('reset').onclick=()=>{halt();S=fresh();want=null;draw();scrollTo(0,0)};
+draw();
+}
+</script>
+</body>
+</html>
